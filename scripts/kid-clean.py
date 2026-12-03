@@ -128,3 +128,18 @@ def add_buddy_card(t):
     return t.replace(anchor, anchor + BUDDY_CARD, 1)
 edit('index.html', add_buddy_card)
 edit('index.html', lambda t: t.replace('PhET / GeoGebra / Qwerty Learner 是站外工具，点开会在新页面打开；英语精选是本站内页。Qwerty Learner 需要键盘，平板接上键盘后使用。', 'PhET / GeoGebra / Qwerty Learner / Magic English Buddy 是站外工具，点开会在新页面打开；英语精选是本站内页。Qwerty Learner 需要键盘，平板接上键盘后使用。'))
+
+# 单词擂台入口：工具箱第 10 张卡（站外，双人同屏背词对战），缺卡时补到工具箱网格末尾（幂等）
+ARENA_CARD = '    <a class="stat-card" href="https://finderchangchang.github.io/word-arena-2/" target="_blank" rel="noopener noreferrer"><div class="stat-num">⚔️ 单词擂台</div><div class="stat-label">双人同屏背词对战：看图选词、答对出招放大招，小学+初中 146 词、可自建词表；免费无广告，接键盘两人一起玩</div></a>\n'
+def add_arena_card(t):
+    if 'word-arena-2' in t: return t
+    i = t.find('kid-tools')
+    if i < 0: return t
+    j = t.find('<p class="stat-note">', i)
+    if j < 0: return t
+    k = t.rfind('</div>', i, j)
+    if k < 0: return t
+    return t[:k] + ARENA_CARD + t[k:]
+edit('index.html', add_arena_card)
+edit('index.html', lambda t: t.replace(' / 江山时序 是站外工具', ' / 江山时序 / 单词擂台 是站外工具'))
+edit('index.html', lambda t: t.replace('Qwerty Learner 需要键盘，平板接上键盘后使用。', 'Qwerty Learner 与单词擂台需要键盘，平板接上键盘后使用。'))
