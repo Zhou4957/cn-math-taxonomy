@@ -5,7 +5,7 @@
 (function () {
   'use strict';
   var SESSION_KEY = 'cnmAuth.v1';
-  var DEFAULT_API = 'https://cnm-auth-proxy.ren4957.workers.dev';
+  var DEFAULT_API = 'https://auth.aaren.de5.net';
   var COOLDOWN_SEC = 60;
 
   /* 接口地址：灰度时可在控制台 localStorage.setItem('cnmApiBase', 'https://xxx.workers.dev') 覆盖。 */

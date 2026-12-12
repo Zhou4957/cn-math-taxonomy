@@ -7,7 +7,7 @@
 - 去掉首页导航跳 pansgo.com 的「资源搜索」外链（网盘搜索）
 - 去掉各页「学习好物」购物入口并删除 goods/ 商品页（京东推广）
 - 兜底修复：结果页 renderResult 若丢了 show(page) 调用则补回（丢了会卡在最后一题、点「下一题」无反应）
-- 登录走自搭代理：assets/account.js 的 DEFAULT_API 改指自有 Worker https://cnm-auth-proxy.ren4957.workers.dev（作者接口只放行主站 Origin，直连报 403 origin_not_allowed）
+- 登录走自搭代理：assets/account.js 的 DEFAULT_API 改指自有 Worker 自定义域名 https://auth.aaren.de5.net（作者接口只放行主站 Origin，直连报 403 origin_not_allowed；workers.dev 域名国内直连被拦，2026-12-11 iPad 实测须开 VPN，故改绑自有域名）
 原作者署名与许可证不动。文件不存在或内容已变时跳过对应项，不报错。
 """
 import re, pathlib, sys
@@ -37,8 +37,11 @@ edit('assets/stats-config.js', stats_off)
 # 登录走自搭代理：作者接口只放行主站 Origin，直连会 403 origin_not_allowed；
 # fork 的 DEFAULT_API 改指自有 Worker（只转发、不存数据）。同步上游后若被覆盖则改回，幂等。
 def use_auth_proxy(t):
-    return t.replace("var DEFAULT_API = 'https://api.math.pansgo.com';",
-                     "var DEFAULT_API = 'https://cnm-auth-proxy.ren4957.workers.dev';")
+    t = t.replace("var DEFAULT_API = 'https://api.math.pansgo.com';",
+                  "var DEFAULT_API = 'https://auth.aaren.de5.net';")
+    t = t.replace("var DEFAULT_API = 'https://cnm-auth-proxy.ren4957.workers.dev';",
+                  "var DEFAULT_API = 'https://auth.aaren.de5.net';")
+    return t
 edit('assets/account.js', use_auth_proxy)
 # 「学习好物」购物入口（各页导航 + 首页大按钮）与商品页本体
 for rel in ALL_PAGES:
