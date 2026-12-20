@@ -153,3 +153,17 @@ def add_arena_card(t):
 edit('index.html', add_arena_card)
 edit('index.html', lambda t: t.replace(' / 江山时序 是站外工具', ' / 江山时序 / 单词擂台 是站外工具'))
 edit('index.html', lambda t: t.replace('Qwerty Learner 需要键盘，平板接上键盘后使用。', 'Qwerty Learner 与单词擂台需要键盘，平板接上键盘后使用。'))
+
+# 活页课本入口：工具箱第 11 张卡（自部署 livebook.aaren.de5.net），缺卡时补到工具箱网格末尾（幂等）
+LIVEBOOK_CARD = '    <a class="stat-card" href="https://livebook.aaren.de5.net/" target="_blank" rel="noopener noreferrer"><div class="stat-num">📖 活页课本</div><div class="stat-label">人教版教材活起来：33 册课本、240 张能亲手探索的活页，物理做实验、化学看分子、地理转地球、数学放回真实世界</div></a>\n'
+def add_livebook_card(t):
+    if 'livebook.aaren.de5.net' in t: return t
+    i = t.find('kid-tools')
+    if i < 0: return t
+    j = t.find('<p class="stat-note">', i)
+    if j < 0: return t
+    k = t.rfind('</div>', i, j)
+    if k < 0: return t
+    return t[:k] + LIVEBOOK_CARD + t[k:]
+edit('index.html', add_livebook_card)
+edit('index.html', lambda t: t.replace(' / 单词擂台 是站外工具', ' / 单词擂台 / 活页课本 是站外工具'))
