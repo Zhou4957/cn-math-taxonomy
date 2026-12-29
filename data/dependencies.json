@@ -31104,84 +31104,6 @@
     "reason": "化石燃料的使用造成空气污染，先学保护我们呼吸的空气。"
   },
   {
-    "topicId": "cns_j122",
-    "prerequisiteId": "cns_j014",
-    "strength": "hard",
-    "reason": "现代宇宙学说是人类对宇宙认识的发展，先学人类对宇宙的探索。"
-  },
-  {
-    "topicId": "cns_j123",
-    "prerequisiteId": "cns_j013",
-    "strength": "hard",
-    "reason": "要解释太阳系是怎样形成的，先认识太阳系的组成与结构。"
-  },
-  {
-    "topicId": "cns_j123",
-    "prerequisiteId": "cns_j122",
-    "strength": "soft",
-    "reason": "星云是宇宙演化中形成的物质，先了解现代宇宙学说。"
-  },
-  {
-    "topicId": "cns_j124",
-    "prerequisiteId": "cns_j123",
-    "strength": "hard",
-    "reason": "恒星由星云收缩诞生，先学太阳系（恒星）是怎样形成的。"
-  },
-  {
-    "topicId": "cns_j125",
-    "prerequisiteId": "cns_j123",
-    "strength": "hard",
-    "reason": "地球是太阳系形成过程中聚集形成的行星，先学太阳系的形成。"
-  },
-  {
-    "topicId": "cns_j125",
-    "prerequisiteId": "cns_j018",
-    "strength": "soft",
-    "reason": "地球的演化包括地壳的变动，先学板块构造学说。"
-  },
-  {
-    "topicId": "cns_j126",
-    "prerequisiteId": "cns_j115",
-    "strength": "hard",
-    "reason": "人类的进化是生物进化的一部分，先学进化的证据。"
-  },
-  {
-    "topicId": "cns_j126",
-    "prerequisiteId": "cns_j116",
-    "strength": "soft",
-    "reason": "人类进化也遵循自然选择，先学自然选择与生物进化。"
-  },
-  {
-    "topicId": "cns_j127",
-    "prerequisiteId": "cns_j117",
-    "strength": "hard",
-    "reason": "DNA 是主要的遗传物质，先学遗传物质与基因。"
-  },
-  {
-    "topicId": "cns_j127",
-    "prerequisiteId": "cns_j118",
-    "strength": "soft",
-    "reason": "遗传病的遗传方式与遗传规律有关，先学遗传规律。"
-  },
-  {
-    "topicId": "cns_j128",
-    "prerequisiteId": "cns_j117",
-    "strength": "hard",
-    "reason": "转基因要把基因转入生物体，先学遗传物质与基因。"
-  },
-  {
-    "topicId": "cns_j128",
-    "prerequisiteId": "cns_j127",
-    "strength": "soft",
-    "reason": "转基因的操作对象是 DNA 片段，先学 DNA 的结构。"
-  },
-  {
-    "topicId": "cns_j128",
-    "prerequisiteId": "cns_j025",
-    "strength": "soft",
-    "reason": "克隆属于无性繁殖，与植物的无性生殖相通。"
-  },
-  {
     "topicId": "cns_j129",
     "prerequisiteId": "cns_p166",
     "strength": "hard",
@@ -31372,6 +31294,108 @@
     "prerequisiteId": "cns_j134",
     "strength": "soft",
     "reason": "维护生态平衡是可持续发展的基础，先学生态系统的稳定性。"
+  },
+  {
+    "topicId": "cns_j144",
+    "prerequisiteId": "cns_j037",
+    "strength": "soft",
+    "reason": "金属的性质与用途以物质的变化与性质为基础，先学物质的变化与性质。"
+  },
+  {
+    "topicId": "cns_j145",
+    "prerequisiteId": "cns_j098",
+    "strength": "hard",
+    "reason": "金属与酸的反应要用到酸的性质，先学酸的性质及其变化。"
+  },
+  {
+    "topicId": "cns_j145",
+    "prerequisiteId": "cns_j144",
+    "strength": "soft",
+    "reason": "先认识金属材料，再学金属的化学性质。"
+  },
+  {
+    "topicId": "cns_j146",
+    "prerequisiteId": "cns_j145",
+    "strength": "hard",
+    "reason": "冶炼和锈蚀都是金属的化学变化，先学金属的化学性质与活动性。"
+  },
+  {
+    "topicId": "cns_j147",
+    "prerequisiteId": "cns_j097",
+    "strength": "hard",
+    "reason": "酸、碱、盐的分类以物质的酸碱性为基础，先学物质的酸碱性。"
+  },
+  {
+    "topicId": "cns_j148",
+    "prerequisiteId": "cns_j147",
+    "strength": "hard",
+    "reason": "物质转化先要分清物质类别，先学物质的分类。"
+  },
+  {
+    "topicId": "cns_j148",
+    "prerequisiteId": "cns_j100",
+    "strength": "soft",
+    "reason": "盐的性质是物质转化的重要一环，先学常见的盐及其性质。"
+  },
+  {
+    "topicId": "cns_j149",
+    "prerequisiteId": "cns_j147",
+    "strength": "soft",
+    "reason": "有机物与无机物的区分是物质分类的一部分，先学物质的分类。"
+  },
+  {
+    "topicId": "cns_j150",
+    "prerequisiteId": "cns_j052",
+    "strength": "hard",
+    "reason": "杠杆平衡涉及力的作用，先学力。"
+  },
+  {
+    "topicId": "cns_j150",
+    "prerequisiteId": "cns_j102",
+    "strength": "soft",
+    "reason": "杠杆做功与功的概念相连，先学功和功率。"
+  },
+  {
+    "topicId": "cns_j151",
+    "prerequisiteId": "cns_j150",
+    "strength": "soft",
+    "reason": "滑轮的实质是杠杆，先学杠杆。"
+  },
+  {
+    "topicId": "cns_j152",
+    "prerequisiteId": "cns_j102",
+    "strength": "hard",
+    "reason": "机械效率以功的计算为基础，先学功和功率。"
+  },
+  {
+    "topicId": "cns_j152",
+    "prerequisiteId": "cns_j151",
+    "strength": "soft",
+    "reason": "滑轮组是测机械效率的常用机械，先学滑轮、轮轴与斜面。"
+  },
+  {
+    "topicId": "cns_j153",
+    "prerequisiteId": "cns_j104",
+    "strength": "hard",
+    "reason": "内燃机利用内能做功，先学物体的内能。"
+  },
+  {
+    "topicId": "cns_j153",
+    "prerequisiteId": "cns_j152",
+    "strength": "soft",
+    "reason": "热机效率与机械效率都是效率概念，先学机械效率。"
+  },
+  {
+    "topicId": "cns_j154",
+    "prerequisiteId": "cns_j153",
+    "strength": "soft",
+    "reason": "交通工具靠动力机械驱动，先学动力机械。"
+  },
+  {
+    "topicId": "cns_j155",
+    "prerequisiteId": "cns_j135",
+    "strength": "soft",
+    "reason": "安全用药是维护健康的一部分，先学健康的含义与影响因素。"
   },
   {
     "topicId": "cne_j062",
@@ -42460,5 +42484,77 @@
     "prerequisiteId": "cnpr_p009",
     "strength": "hard",
     "reason": "综合挑战需要融会贯通顺序执行、循环与条件判断完成多段路线规划"
+  },
+  {
+    "topicId": "cnm_p299",
+    "prerequisiteId": "cnm_p142",
+    "strength": "hard",
+    "reason": "学习「用字母表示数量关系」需要先掌握「用字母表示数」。"
+  },
+  {
+    "topicId": "cnm_p300",
+    "prerequisiteId": "cnm_p299",
+    "strength": "hard",
+    "reason": "学习「探索规律」需要先会用含字母的式子表示数量关系。"
+  },
+  {
+    "topicId": "cnm_p300",
+    "prerequisiteId": "cnm_p060",
+    "strength": "soft",
+    "reason": "学习「探索规律」可以先回顾「简单的变化规律」。"
+  },
+  {
+    "topicId": "cnm_p301",
+    "prerequisiteId": "cnm_p221",
+    "strength": "hard",
+    "reason": "学习「观察的范围」需要先掌握「观察简单的立体积木」，能从不同方向辨认物体形状。"
+  },
+  {
+    "topicId": "cnm_p301",
+    "prerequisiteId": "cnm_p099",
+    "strength": "soft",
+    "reason": "判断观察范围时需要用直的视线分析遮挡，先了解「线段、射线、直线的概念」有助于画视线。"
+  },
+  {
+    "topicId": "cnm_p302",
+    "prerequisiteId": "cnm_p014",
+    "strength": "hard",
+    "reason": "学习「立体图形的截面」需要先掌握「认识长方体、正方体、圆柱和球」。"
+  },
+  {
+    "topicId": "cnm_p302",
+    "prerequisiteId": "cnm_p023",
+    "strength": "hard",
+    "reason": "辨认切开立体图形后得到的平面截面形状，需要先掌握「认识平面图形」。"
+  },
+  {
+    "topicId": "cnm_p302",
+    "prerequisiteId": "cnm_p221",
+    "strength": "soft",
+    "reason": "想象立体图形的内部切面时，先学过「观察简单的立体积木」有助于建立空间观念。"
+  },
+  {
+    "topicId": "cnm_p303",
+    "prerequisiteId": "cnm_p221",
+    "strength": "hard",
+    "reason": "学习「正方体翻滚与立体积木搭建」需要先掌握「观察简单的立体积木」。"
+  },
+  {
+    "topicId": "cnm_p303",
+    "prerequisiteId": "cnm_p222",
+    "strength": "soft",
+    "reason": "推理正方体翻滚后的相对面与邻面关系时，先学过「长方体纸盒的展开」有帮助。"
+  },
+  {
+    "topicId": "cnm_316",
+    "prerequisiteId": "cnm_183",
+    "strength": "hard",
+    "reason": "菱形、矩形和正方形都是特殊的平行四边形，认识它们需要先掌握平行四边形的性质"
+  },
+  {
+    "topicId": "cnm_316",
+    "prerequisiteId": "cnm_184",
+    "strength": "soft",
+    "reason": "在平行四边形基础上附加条件认识特殊平行四边形时，先掌握平行四边形的判定有帮助"
   }
 ]
